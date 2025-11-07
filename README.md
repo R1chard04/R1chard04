@@ -1,4 +1,11 @@
-## Hi there 👋
+## Hello! 👋
+I'm Richard, a 3rd-year Software Engineering student at the University of Waterloo. 
+
+I'm passionate about all areas of software engineering, particularly full-stack. I've previously worked at [HubSpot](https://www.hubspot.com/), [Shopify](https://www.shopify.com/ca), and a bunch of startups.
+
+📫 Feel free to reach out!
+- Email: r5miao@uwaterloo.ca
+- Linkedin: https://www.linkedin.com/in/r-miaoo/
 
 <!--
 **R1chard04/R1chard04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
