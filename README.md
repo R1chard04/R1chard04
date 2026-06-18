@@ -1,7 +1,7 @@
 ## Hello! 👋
 I'm Richard, a 4th-year Software Engineering student at the University of Waterloo. 
 
-I'm passionate about all areas of software engineering, particularly full-stack. I've previously worked at [HubSpot](https://www.hubspot.com/), [Shopify](https://www.shopify.com/ca), and a bunch of startups.
+I'm passionate about all areas of software engineering, particularly full-stack. I've previously worked at [Cloudflare](https://www.cloudflare.com/), [HubSpot](https://www.hubspot.com/), [Shopify](https://www.shopify.com/ca), and a bunch of startups.
 
 📫 Feel free to reach out!
 - Email: richard.miao@uwaterloo.ca
